@@ -1,0 +1,11 @@
+num1 = input("Enter the first number: ")
+num2 = input("Enter the second number: ")
+
+sum = float(num1) + float(num2)
+minus = float(num1) - float(num2)
+division = float(num1) / float(num2)
+multiplication = float(num1) * float(num2)
+print("The sum of " + num1 + " and " + num2 + " is: " + str(sum))
+print("The difference of " + num1 + " and " + num2 + " is: " + str(minus))
+print("The division of " + num1 + " and " + num2 + " is: " + str(division))
+print("The multiplication of " + num1 + " and " + num2 + " is: " + str(multiplication))
